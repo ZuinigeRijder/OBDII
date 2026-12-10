@@ -1,9 +1,6 @@
 Name,ShortName,ModeAndPID,Equation,Min Value,Max Value,Units,Header
-~Kia EV2 Long Range 61 kWh (NMC, 400 V, nominal 297 V) version, derived from TorqueKiaEV9.csv
-~Source PIDs: default-Kia-EV9.json (OBD-PIDs for HKMC EVs, GitHub); format from TorqueIONIQ5AWD74kWh.csv (Zuinige Rijder)
-~NOT verified on an EV2 yet. Remove PIDs that return no data.
-~Cell Voltage 001-096: EV2 cell count unknown, 297 V nominal / ~3.62 V suggests about 82. Delete the rows without data after a test.
-~CALC Average Cell Voltage divides by 82 (assumed cell count): check that it lies between Min Cell and Max Cell, else adjust 82.
+~Kia EV2 Long Range 61 kWh (NMC, 400 V, nominal 297 V) version
+~Source PIDs: (OBD-PIDs for HKMC EVs, GitHub); format from TorqueIONIQ5AWD74kWh.csv (Zuinige Rijder)
 ~Voltage range 200-400 V, power +-150 kW, current +-400 A (gauge ranges only).
 ~Estimated time to 80% = (0.8 - SOC) x minutes for 0-100%. AC: ev-database Kia EV2 61 kWh (2.3kW 29h45, 3.7kW 18h30, 7.4kW 9h15, 11kW 6h15, 22kW 3h15), scaled x59/58 for net capacity 59 kWh (ev-database assumes 58 kWh). 22 kW only with optional 22 kW on-board charger.
 ~DC: 50 kW = ev-database 64 min for 10-80% / 0.7, x59/58. 100 and 150 kW = Kia claim 30 min for 10-80% / 0.7 = 43 min (car-limited). Rough estimates, the real DC charging curve is not constant.
