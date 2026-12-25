@@ -294,7 +294,7 @@ Name,ShortName,ModeAndPID,Equation,Min Value,Max Value,Units,Header
 !_ABRP_Fast_Charging,Charging,,val{000_Rapid Charge Port},0,1,,
 !_ABRP_State of Charge BMS,SOC BMS,,val{000_State of Charge BMS},0,100,%,
 !_ABRP_State of Charge Display,SOC,,val{000_State of Charge Display},0,100,%,
-!_ABRP_Max Deterioration,SOH,,val{000_Maximum Deterioration},0,100,%,
+!_ABRP_State of Health,SOH,,val{000_State of Health},0,100,%,
 001_Tire Pressure Front Left,FL,0x22C00B,e/5,0.00,120.00,psi,7A0
 001_Tire Pressure Front Right,FR,0x22C00B,j/5,0.00,120.00,psi,7A0
 001_Tire Pressure Back Left,BL,0x22C00B,o/5,0.00,120.00,psi,7A0
