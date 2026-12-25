@@ -19,7 +19,7 @@ Save the background and dashboard in the internal storage of your phone (before 
 Android/data/org.prowl.torque/files/dashboards
 ```
 
-Copy appropriate .csv [TorqueKiaEV2_61kWh.csv](https://github.com/ZuinigeRijder/OBDII/blob/main/TorqueKiaEV2_61kWh.csv) or [TorqueIONIQ5AWD74kWh.csv](https://github.com/ZuinigeRijder/OBDII/blob/main/TorqueIONIQ5AWD74kWh.csv) to smartphone and then import it in Torque Pro:
+Copy appropriate .csv [TorqueKiaEV2_42kWh.csv](https://github.com/ZuinigeRijder/OBDII/blob/main/TorqueKiaEV2_42kWh.csv), [TorqueKiaEV2_61kWh.csv](https://github.com/ZuinigeRijder/OBDII/blob/main/TorqueKiaEV2_61kWh.csv) or [TorqueIONIQ5AWD74kWh.csv](https://github.com/ZuinigeRijder/OBDII/blob/main/TorqueIONIQ5AWD74kWh.csv) to smartphone and then import it in Torque Pro:
 - TorquePro, gear icon, "Settings", "Additional PIDs/Sensors", top right hamburger menu, "Import CSV", open the *.csv file
 
 # Topics related to Torque Pro and OBDII:
