@@ -22,6 +22,17 @@ Android/data/org.prowl.torque/files/dashboards
 Copy appropriate .csv [TorqueKiaEV2_42kWh.csv](https://github.com/ZuinigeRijder/OBDII/blob/main/TorqueKiaEV2_42kWh.csv), [TorqueKiaEV2_61kWh.csv](https://github.com/ZuinigeRijder/OBDII/blob/main/TorqueKiaEV2_61kWh.csv) or [TorqueIONIQ5AWD74kWh.csv](https://github.com/ZuinigeRijder/OBDII/blob/main/TorqueIONIQ5AWD74kWh.csv) to smartphone and then import it in Torque Pro:
 - TorquePro, gear icon, "Settings", "Additional PIDs/Sensors", top right hamburger menu, "Import CSV", open the *.csv file
 
+# car scanner
+According to car scanner the following Battery temperatures have the following meaning for the Kia EV2:
+![alt text](https://raw.githubusercontent.com/ZuinigeRijder/OBDII/main/ScreenshotsKiaEV2/CarScanner/TemperaturesMore.png)
+- B02 = rear>>
+- B07 = Battery module
+- B08 = Coolant in module
+- B10 = Coolant out module
+- B16 = rear>>
+- B17 = battery bottom (not added as PID yet to .csv files)
+- B18 = battery bottom (not added as PID yet to .csv files)
+
 # Topics related to Torque Pro and OBDII:
 - [Torque Pro PIDs for IONIQ 5 (English)](https://www.ioniqforum.com/threads/torque-pro-pids-for-ioniq-5.37793/)
 - [Torque Pro PIDs for IONIQ 5 (German)](https://www.goingelectric.de/forum/viewtopic.php?p=1675932#p1675932)
